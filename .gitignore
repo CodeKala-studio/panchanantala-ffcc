@@ -39,3 +39,17 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Local raw videos & extracted frames (uploaded to Cloudflare R2)
+media-build/
+*.mp4
+*.pdf
+# Environment secrets
+.env*
+!.env.example
+# Local raw videos & extracted frames (uploaded to Cloudflare R2)
+media-build/
+*.mp4
+*.pdf
+# Environment secrets
+.env*
+!.env.example
